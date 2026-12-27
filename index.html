@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111313">
+  <meta name="description" content="نمونه آزمایشی صفحه معرفی ورزشکار کیوکوشین؛ شامل بیوگرافی، افتخارات و گالری تصاویر. تمام اطلاعات این صفحه ساختگی هستند.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>آرمان نیک‌فر | نمونه صفحه قهرمان کیوکوشین</title>
+  <style>
+    :root{--ink:#111313;--ink2:#191d1b;--paper:#f2efe8;--muted:#a9aaa3;--gold:#d8b66d;--gold2:#f0d99f;--line:rgba(255,255,255,.12);--max:1160px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--ink);color:#f7f5ef;font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+    .demo{position:relative;z-index:5;text-align:center;background:#f4d28a;color:#292319;font-size:12px;padding:7px 15px;font-weight:700}
+    .header{position:sticky;top:0;z-index:4;background:rgba(17,19,19,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;direction:ltr}
+    .brand-mark{width:39px;height:39px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:20px;font-weight:900;transform:rotate(45deg)}
+    .brand-mark span{transform:rotate(-45deg)}
+    .brand-copy{line-height:1.25}
+    .brand-copy strong{display:block;letter-spacing:2px;font-size:12px}
+    .brand-copy small{color:var(--muted);font-size:9px;letter-spacing:3px}
+    .links{display:flex;align-items:center;gap:28px;color:#c5c6bf;font-size:13px}
+    .links a:hover{color:var(--gold2)}
+    .nav-cta{border:1px solid rgba(216,182,109,.6);color:var(--gold2);padding:9px 16px;font-size:12px}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:white;padding:7px 11px}
+    .hero{position:relative;overflow:hidden;min-height:670px;display:flex;align-items:center;background:radial-gradient(ellipse at 70% 35%,#343a34 0%,#1a201d 35%,#101312 72%)}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,19,18,.97) 0%,rgba(16,19,18,.84) 43%,rgba(16,19,18,.12) 100%);z-index:1}
+    .hero-photo{position:absolute;inset:0 0 0 auto;width:61%;height:100%;object-fit:cover;object-position:center 35%;opacity:.68;filter:grayscale(20%) contrast(1.05);mask-image:linear-gradient(90deg,transparent 0%,black 34%)}
+    .hero .wrap{position:relative;z-index:2}
+    .hero-content{max-width:650px;padding:92px 0 105px}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:12px;letter-spacing:2px;margin-bottom:24px}
+    .eyebrow:before{content:"";height:1px;width:42px;background:var(--gold)}
+    h1{font-size:clamp(42px,7vw,78px);line-height:1.2;margin:0 0 12px;font-weight:900;letter-spacing:-2px}
+    h1 span{display:block;color:var(--gold2)}
+    .latin{direction:ltr;text-align:right;color:#c2c2ba;font-size:14px;letter-spacing:5px;margin:17px 0 24px}
+    .hero-desc{color:#d2d3cc;max-width:510px;font-size:15px;line-height:2.2}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;font-size:13px;transition:.2s}
+    .btn-primary{background:var(--gold);color:#171916;font-weight:800}
+    .btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}
+    .btn-ghost{border:1px solid rgba(255,255,255,.28);color:#f4f1e8}
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+    .hero-note{margin-top:42px;color:#a6aaa1;font-size:11px;display:flex;align-items:center;gap:10px}
+    .hero-note:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+    .scroll-mark{position:absolute;bottom:34px;left:34px;z-index:2;color:#aaa;font-size:10px;writing-mode:vertical-rl;letter-spacing:3px}
+    .stats{background:var(--gold);color:#171916}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:26px 0}
+    .stat{text-align:center;border-left:1px solid rgba(0,0,0,.18)}
+    .stat:last-child{border:0}
+    .stat strong{font-size:27px;line-height:1.3;display:block;font-weight:900}
+    .stat span{font-size:11px;color:#51452f}
+    section{padding:105px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:45px}
+    .kicker{color:var(--gold);font-size:11px;letter-spacing:2px;margin-bottom:10px}
+    h2{font-size:clamp(30px,4vw,46px);margin:0;line-height:1.4}
+    .section-sub{max-width:420px;color:#aeb0a9;font-size:13px;line-height:2}
+    .about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+    .about-art{position:relative;min-height:490px;background:#222823;overflow:hidden}
+    .about-art img{width:100%;height:490px;object-fit:cover;display:block;filter:grayscale(18%)}
+    .frame{position:absolute;inset:18px;border:1px solid rgba(240,217,159,.6);pointer-events:none}
+    .photo-tag{position:absolute;bottom:34px;right:34px;background:var(--gold);color:#151816;padding:11px 16px;font-size:11px;font-weight:800}
+    .about-copy p{color:#bfc1b9;font-size:14px;line-height:2.3}
+    .about-copy .lead{font-size:18px;color:#f4f1e9;line-height:2.1}
+    .detail-list{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:30px}
+    .detail{padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}
+    .detail span{color:#888f85;display:block;font-size:10px}
+    .detail strong{font-weight:600;color:#f3f0e8}
+    .achievements{background:#1b201d}
+    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .award{padding:30px;background:#222923;border:1px solid rgba(255,255,255,.07);min-height:220px;position:relative;overflow:hidden;transition:.25s}
+    .award:hover{transform:translateY(-5px);border-color:rgba(216,182,109,.55)}
+    .award:after{content:attr(data-no);position:absolute;left:12px;bottom:-32px;color:rgba(255,255,255,.035);font-size:120px;font-weight:900;line-height:1}
+    .award-year{color:var(--gold);font-size:11px;letter-spacing:2px}
+    .award h3{font-size:19px;margin:18px 0 8px}
+    .award p{color:#aeb3a9;font-size:12px;line-height:2}
+    .award-icon{width:40px;height:40px;border:1px solid rgba(216,182,109,.45);display:grid;place-items:center;color:var(--gold);font-size:18px}
+    .gallery-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}
+    .gallery-item{position:relative;overflow:hidden;background:#272d28;cursor:pointer}
+    .gallery-item:first-child{grid-row:span 2}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s;filter:grayscale(15%)}
+    .gallery-item:hover img{transform:scale(1.06)}
+    .gallery-item:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+    .gallery-caption{position:absolute;z-index:1;bottom:17px;right:19px;left:16px;font-size:12px;color:white}
+    .gallery-caption small{display:block;color:#e0c88f;font-size:10px;margin-bottom:4px}
+    .quote{background:var(--gold);color:#161916;padding:72px 0;text-align:center}
+    .quote-mark{font-family:Georgia,serif;font-size:70px;line-height:.7;color:rgba(20,25,20,.25)}
+    .quote blockquote{max-width:780px;margin:15px auto 20px;font-size:clamp(21px,3vw,34px);line-height:1.8;font-weight:800}
+    .quote small{font-size:11px;color:#655635}
+    .contact{background:#1a1f1b}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;border:1px solid rgba(216,182,109,.42);padding:40px 46px;background:linear-gradient(110deg,rgba(216,182,109,.08),transparent)}
+    .contact-box p{color:#aeb3a9;font-size:13px;margin:8px 0 0}
+    footer{padding:32px 0;background:#101211;color:#878d84;font-size:10px}
+    .footer-top{display:flex;justify-content:space-between;gap:25px;align-items:center;padding-bottom:24px;border-bottom:1px solid var(--line)}
+    .credits{line-height:2.2;margin-top:18px;color:#777e75}
+    .credits a{text-decoration:underline;color:#b8a16c}
+    .copyright{margin-top:17px;display:flex;justify-content:space-between;gap:12px}
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:20;display:none;align-items:center;justify-content:center;padding:30px}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(100%,1100px);max-height:85vh;object-fit:contain}
+    .lightbox button{position:absolute;top:20px;left:24px;background:none;border:1px solid #777;color:white;padding:8px 14px;cursor:pointer}
+    @media(max-width:850px){.hero{min-height:600px}.hero-photo{width:100%;opacity:.38;mask-image:linear-gradient(90deg,transparent,black 55%)}.hero:before{background:linear-gradient(90deg,rgba(16,19,18,.88),rgba(16,19,18,.52))}.about-grid{gap:32px}.timeline{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-rows:190px 190px}.section-sub{max-width:320px}}
+    @media(max-width:640px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:66px}.links{display:none;position:absolute;top:66px;right:0;left:0;background:#171c19;border-bottom:1px solid var(--line);padding:20px 24px;flex-direction:column;align-items:stretch;gap:15px}.links.open{display:flex}.links a{padding:5px 0}.nav-cta{display:none}.menu-btn{display:block}.hero{min-height:610px}.hero-content{padding:75px 0 90px}h1{font-size:48px}.latin{text-align:right;font-size:11px}.hero-desc{font-size:13px}.stats-grid{grid-template-columns:1fr 1fr;gap:20px 0}.stat:nth-child(2){border:0}.stat strong{font-size:23px}section{padding:76px 0}.section-head{display:block;margin-bottom:32px}.section-sub{margin-top:14px;max-width:none}.about-grid{grid-template-columns:1fr;gap:32px}.about-art,.about-art img{min-height:360px;height:360px}.about-copy .lead{font-size:16px}.detail-list{gap:0 15px}.timeline{grid-template-columns:1fr}.award{min-height:190px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:240px 160px 160px}.gallery-item:first-child{grid-column:span 2;grid-row:auto}.gallery-item:nth-child(2){grid-column:span 1}.contact-box{display:block;padding:28px 22px}.contact-box .btn{margin-top:20px}.footer-top,.copyright{display:block}.copyright span{display:block;margin-top:8px}.scroll-mark{display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="demo">این یک نمونه آزمایشی است؛ نام، افتخارات و اطلاعات ورزشکار فرضی هستند.</div>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="بازگشت به ابتدا">
+        <span class="brand-mark"><span>極</span></span>
+        <span class="brand-copy"><strong>KYOKUSHIN</strong><small>ATHLETE PROFILE</small></span>
+      </a>
+      <nav class="links" id="navLinks">
+        <a href="#about">معرفی</a><a href="#achievements">افتخارات</a><a href="#gallery">گالری تصاویر</a><a href="#contact">ارتباط</a>
+      </nav>
+      <a class="nav-cta" href="#achievements">مشاهده افتخارات ↙</a>
+      <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg/1280px-K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg" alt="عکس آرشیوی مسابقه کاراته؛ تصویر ورزشکار نمونه نیست" fetchpriority="high">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="eyebrow">مسیر قهرمانی · انضباط · اراده</div>
+          <h1>آرمان <span>نیک‌فر</span></h1>
+          <div class="latin">ARMAN NIKFAR · KYOKUSHIN KARATE</div>
+          <p class="hero-desc">قدرت فقط در ضربه نیست؛ در تمرین هرروزه، احترام به حریف و ایستادن دوباره بعد از هر شکست ساخته می‌شود. این صفحه، نمونه‌ای از معرفی حرفه‌ای یک ورزشکار رزمی است.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#achievements">مرور افتخارات <span>↙</span></a>
+            <a class="btn btn-ghost" href="#gallery">مشاهده گالری تصاویر</a>
+          </div>
+          <div class="hero-note">قالب نمایشی برای معرفی ورزشکار و سوابق مسابقات</div>
+        </div>
+      </div>
+      <div class="scroll-mark">SCROLL TO EXPLORE</div>
+    </section>
+
+    <div class="stats">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong>۱۲+</strong><span>سال سابقه تمرین · نمونه</span></div>
+        <div class="stat"><strong>۰۳</strong><span>عنوان قهرمانی · نمونه</span></div>
+        <div class="stat"><strong>۲۴</strong><span>مسابقه ثبت‌شده · نمونه</span></div>
+        <div class="stat"><strong>۱</strong><span>هدف؛ پیشرفت مداوم</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-art">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Karate%2C_entrenamiento_de_Bunkai_y_Kihon_Kumite_en_Musha_Dojo.jpg" alt="تمرین تکنیک‌های کاراته در باشگاه؛ تصویر آرشیوی">
+          <div class="frame"></div><div class="photo-tag">روح کیوکوشین · نمونه</div>
+        </div>
+        <div class="about-copy">
+          <div class="kicker">01 / درباره ورزشکار</div>
+          <h2>فراتر از یک<br>مسابقه</h2>
+          <p class="lead">کیوکوشین، مدرسه‌ای برای ساختن ذهنی آرام و اراده‌ای محکم است.</p>
+          <p>در این بخش، بیوگرافی ورزشکار، مسیر ورود به دنیای رزمی، سبک فعالیت، نام باشگاه و مربی، و مهم‌ترین نقاط عطف دوران ورزشی قرار می‌گیرد. متن فعلی صرفاً برای نمایش چیدمان صفحه نوشته شده است.</p>
+          <div class="detail-list">
+            <div class="detail"><span>رشته ورزشی</span><strong>کاراته کیوکوشین · نمونه</strong></div>
+            <div class="detail"><span>باشگاه</span><strong>آکادمی مبارزان · فرضی</strong></div>
+            <div class="detail"><span>مربی</span><strong>سنسی رضا کیانی · فرضی</strong></div>
+            <div class="detail"><span>محل فعالیت</span><strong>تهران · نمونه</strong></div>
+            <div class="detail"><span>رده مسابقات</span><strong>بزرگسالان · نمونه</strong></div>
+            <div class="detail"><span>وزن</span><strong>۷۵- کیلوگرم · نمونه</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="achievements" id="achievements">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">02 / افتخارات ورزشی</div><h2>نتیجه تلاش،<br>روی تاتامی</h2></div>
+          <p class="section-sub">در نسخه نهایی، عنوان دقیق مسابقه، سال، رده وزنی و مدرک یا لینک خبر رسمی برای هر افتخار درج می‌شود.</p>
+        </div>
+        <div class="timeline">
+          <article class="award" data-no="01"><div class="award-icon">♛</div><div class="award-year">۱۴۰۴ · نمونه فرضی</div><h3>مقام اول مسابقات کشوری</h3><p>رده بزرگسالان · وزن ۷۵- کیلوگرم<br>عنوان نمایشی برای نمونه طراحی</p></article>
+          <article class="award" data-no="02"><div class="award-icon">✦</div><div class="award-year">۱۴۰۳ · نمونه فرضی</div><h3>نایب‌قهرمانی مسابقات استانی</h3><p>مسابقات انتخابی استان<br>عنوان نمایشی برای نمونه طراحی</p></article>
+          <article class="award" data-no="03"><div class="award-icon">◎</div><div class="award-year">۱۴۰۲ · نمونه فرضی</div><h3>انتخابی تیم استان</h3><p>حضور در اردوی آماده‌سازی<br>عنوان نمایشی برای نمونه طراحی</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">03 / گالری تصاویر</div><h2>لحظه‌های رقابت</h2></div>
+          <p class="section-sub">تصاویر این نسخه آرشیوی و صرفاً جهت نمایش طراحی هستند؛ در سایت واقعی با عکس‌های خود ورزشکار و با اجازه او جایگزین می‌شوند.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg/1280px-K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg/1280px-K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg" alt="مسابقه کاراته مردان؛ تصویر آرشیوی"><div class="gallery-caption"><small>تصویر آرشیوی</small>لحظه‌ای از رقابت روی تاتامی</div></div>
+          <div class="gallery-item" data-full="https://upload.wikimedia.org/wikipedia/commons/9/99/Karate%2C_entrenamiento_de_Bunkai_y_Kihon_Kumite_en_Musha_Dojo.jpg"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Karate%2C_entrenamiento_de_Bunkai_y_Kihon_Kumite_en_Musha_Dojo.jpg/960px-Karate%2C_entrenamiento_de_Bunkai_y_Kihon_Kumite_en_Musha_Dojo.jpg" alt="تمرین تکنیک‌های کاراته؛ تصویر آرشیوی"><div class="gallery-caption"><small>تصویر آرشیوی</small>تمرین و آمادگی</div></div>
+          <div class="gallery-item" data-full="https://upload.wikimedia.org/wikipedia/commons/4/4f/2019_Karate_International_tournament_fight.jpg"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019_Karate_International_tournament_fight.jpg/1280px-2019_Karate_International_tournament_fight.jpg" alt="مسابقه بین‌المللی کاراته؛ تصویر آرشیوی"><div class="gallery-caption"><small>تصویر آرشیوی</small>تمرکز در لحظه حساس</div></div>
+          <div class="gallery-item" data-full="https://upload.wikimedia.org/wikipedia/commons/f/ff/Karate_tournament_combat.jpg"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Karate_tournament_combat.jpg/1280px-Karate_tournament_combat.jpg" alt="رقابت کاراته در سالن مسابقات؛ تصویر آرشیوی"><div class="gallery-caption"><small>تصویر آرشیوی</small>رقابت و احترام</div></div>
+          <div class="gallery-item" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg/1280px-K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg/1280px-K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg" alt="ورزشکاران در رقابت کاراته؛ تصویر آرشیوی"><div class="gallery-caption"><small>تصویر آرشیوی</small>قدرت در کنار انضباط</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="quote">
+      <div class="wrap">
+        <div class="quote-mark">“</div>
+        <blockquote>هزار بار زمین بخور؛ مهم این است که هزار و یکمین بار، محکم‌تر برخیزی.</blockquote>
+        <small>جمله الهام‌بخش نمونه برای صفحه ورزشکار</small>
+      </div>
+    </div>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-box">
+        <div><div class="kicker">04 / ارتباط و همکاری</div><h2>برای ارتباط آماده‌ام</h2><p>در نسخه نهایی، لینک شبکه‌های اجتماعی یا راه ارتباطی عمومی ورزشکار اینجا قرار می‌گیرد.</p></div>
+        <a class="btn btn-primary" href="mailto:athlete@example.com">ارسال پیام <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top"><span>KYOKUSHIN · ATHLETE PROFILE</span><span>طراحی نمونه صفحه معرفی ورزشکار</span></div>
+      <div class="credits">
+        <strong style="color:#c8b17a">اعتبار تصاویر آرشیوی:</strong><br>
+        عکس مسابقه مردان: Martin Rulsch، Wikimedia Commons، <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> ·
+        <a href="https://commons.wikimedia.org/wiki/File:K1PL_Berlin_2018-09-16_Male_Kumite_%E2%80%9367_kg_33.jpg" target="_blank" rel="noopener">منبع تصویر</a>؛
+        تصاویر مسابقات: Miguel Angel Omaña Rojas، Wikimedia Commons، <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a> ·
+        <a href="https://commons.wikimedia.org/wiki/File:2019_Karate_International_tournament_fight.jpg" target="_blank" rel="noopener">تصویر ۱</a> ·
+        <a href="https://commons.wikimedia.org/wiki/File:Karate_tournament_combat.jpg" target="_blank" rel="noopener">تصویر ۲</a>؛
+        عکس تمرین: Norkiña، Wikimedia Commons، <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> ·
+        <a href="https://commons.wikimedia.org/wiki/File:Karate,_entrenamiento_de_Bunkai_y_Kihon_Kumite_en_Musha_Dojo.jpg" target="_blank" rel="noopener">منبع تصویر</a>.
+      </div>
+      <div class="copyright"><span>© ۲۰۲۶ · نسخه نمایشی</span><span>تمام اطلاعات ورزشی و هویتی این صفحه ساختگی‌اند.</span></div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="نمایش تصویر بزرگ">
+    <button id="closeLightbox" aria-label="بستن">بستن ✕</button><img id="lightboxImage" src="" alt="نمایش بزرگ تصویر">
+  </div>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    const lightbox=document.getElementById('lightbox');
+    const lightboxImage=document.getElementById('lightboxImage');
+    document.querySelectorAll('.gallery-item').forEach(item=>item.addEventListener('click',()=>{
+      lightboxImage.src=item.dataset.full;lightbox.classList.add('open');document.body.style.overflow='hidden';
+    }));
+    function closeLightbox(){lightbox.classList.remove('open');lightboxImage.src='';document.body.style.overflow='';}
+    document.getElementById('closeLightbox').addEventListener('click',closeLightbox);
+    lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox();});
+  </script>
+</body>
+</html>
